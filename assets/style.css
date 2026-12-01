@@ -438,3 +438,28 @@ section.tema .grade { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr
 .val-rodape { font-size: .85rem; color: var(--suave); margin-top: 16px; }
 
 .destaque-validador { background: #fff; border: 2px solid var(--verde, #12a150); border-radius: var(--raio); padding: 14px 18px; margin: 22px 0 10px; }
+
+/* estilos-antes-inline: gerado por csp-estilos.js */
+.e-0e2f7ce { --cor:#ef8f0a !important }  /* --cor:#ef8f0a */
+.e-1169661 { margin:0 !important }  /* margin:0 */
+.e-1b2a234 { --cor:#2b3383 !important }  /* --cor:#2b3383 */
+.e-1e3c153 { --cor:#b5157e !important }  /* --cor:#b5157e */
+.e-3a2650f { text-align:center !important; max-width:680px !important }  /* text-align:center;max-width:680px */
+.e-49fcd85 { margin-top:24px !important }  /* margin-top:24px */
+.e-4b44eae { color:#ff9ea1 !important }  /* color:#ff9ea1 */
+.e-5592241 { --cor:#3149a8 !important }  /* --cor:#3149a8 */
+.e-583f758 { margin-top:28px !important }  /* margin-top:28px */
+.e-5b9f867 { --cor:#ea6a4b !important }  /* --cor:#ea6a4b */
+.e-794d6bf { --cor:#2f6eb5 !important }  /* --cor:#2f6eb5 */
+.e-87f33f3 { --cor:#0e9f85 !important }  /* --cor:#0e9f85 */
+.e-8d79f6d { color:var(--suave) !important }  /* color:var(--suave) */
+.e-91a8701 { text-align:center !important }  /* text-align:center */
+.e-a4a8b04 { --cor:#0a9c4b !important }  /* --cor:#0a9c4b */
+.e-c0ef119 { --cor:#d63a28 !important }  /* --cor:#d63a28 */
+.e-c2f8546 { margin-top:32px !important }  /* margin-top:32px */
+.e-cf6127b { color:var(--suave) !important; font-size:.9rem !important; margin-top:18px !important }  /* color:var(--suave);font-size:.9rem;margin-top:18px */
+.e-d462248 { margin-top:0 !important }  /* margin-top:0 */
+.e-d8c5cdd { --cor:#0f8aa0 !important }  /* --cor:#0f8aa0 */
+.e-d9f1497 { margin-top:40px !important }  /* margin-top:40px */
+.e-f9bafa8 { --cor:#6a2580 !important }  /* --cor:#6a2580 */
+/* fim estilos-antes-inline */

@@ -194,7 +194,8 @@
     var n = nivel(res.risco);
     saida.innerHTML = '';
     saida.hidden = false;
-    var barra = el('div', { class: 'val-barra' }, [el('span', { style: 'width:' + Math.max(res.risco, 3) + '%' })]);
+    var preench = el('span'); preench.style.width = Math.max(res.risco, 3) + '%';
+    var barra = el('div', { class: 'val-barra' }, [preench]);
     var topo = el('div', { class: 'val-topo nivel-' + n.cls }, [
       el('p', { class: 'val-rotulo', text: 'Risco de golpe' }),
       el('p', { class: 'val-numero', text: res.risco + '%' }),

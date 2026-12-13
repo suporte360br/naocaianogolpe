@@ -463,3 +463,6 @@ section.tema .grade { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr
 .e-d9f1497 { margin-top:40px !important }  /* margin-top:40px */
 .e-f9bafa8 { --cor:#6a2580 !important }  /* --cor:#6a2580 */
 /* fim estilos-antes-inline */
+/* Golpes em alta: destaque para conteúdo novo (12/12/2026) */
+.vitrine-slide.novo { background: linear-gradient(180deg, #fff4f2 0%, #fff 55%); }
+.vitrine-selo { display: inline-block; padding: 4px 12px; border-radius: 999px; background: #e5484d; color: #fff; font-weight: 800; font-size: .8rem; letter-spacing: .3px; text-transform: uppercase; }

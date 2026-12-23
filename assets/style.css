@@ -466,3 +466,8 @@ section.tema .grade { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr
 /* Golpes em alta: destaque para conteúdo novo (12/12/2026) */
 .vitrine-slide.novo { background: linear-gradient(180deg, #fff4f2 0%, #fff 55%); }
 .vitrine-selo { display: inline-block; padding: 4px 12px; border-radius: 999px; background: #e5484d; color: #fff; font-weight: 800; font-size: .8rem; letter-spacing: .3px; text-transform: uppercase; }
+
+/* Gorro de Natal no logo do topo: main.js liga a classe "natal" de 1º/12 a 6/1 */
+.natal .topo .marca { position: relative; }
+.natal .topo .marca::before { content: ""; position: absolute; left: 1px; top: 50%; width: 37px; height: 28px; margin-top: -34px; background: url("../img/gorro-natal.svg") center / contain no-repeat; transform: rotate(-7deg); pointer-events: none; }
+.natal .topo .marca svg { transform: translateY(5px); }

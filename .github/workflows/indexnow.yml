@@ -1,0 +1,29 @@
+name: Avisar o Bing (IndexNow)
+
+on:
+  push:
+    branches: [main]
+    paths: [sitemap.xml]
+  workflow_dispatch:
+    inputs:
+      antes:
+        description: Commit anterior para comparar, ou "tudo" para enviar todas as páginas
+        default: tudo
+
+permissions:
+  contents: read
+
+concurrency: indexnow
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: node .github/indexnow.mjs
+        env:
+          ANTES: ${{ github.event_name == 'push' && github.event.before || inputs.antes }}

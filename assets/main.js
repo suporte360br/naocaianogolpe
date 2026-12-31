@@ -1,3 +1,10 @@
+// E-mail de contato montado aqui, fora do HTML, para não ser coletado por robôs de spam
+document.querySelectorAll('a[data-correio]').forEach(a => {
+  const e = ['contato', 'naocaianogolpe.com.br'].join('@');
+  a.href = 'mailto:' + e;
+  a.textContent = a.textContent.replace('contato [arroba] naocaianogolpe.com.br', e);
+});
+
 // Gorro de Natal no logo, de 1º de dezembro a 6 de janeiro
 const hoje = new Date();
 if (hoje.getMonth() === 11 || (hoje.getMonth() === 0 && hoje.getDate() <= 6)) document.documentElement.classList.add('natal');
